@@ -1,0 +1,4 @@
+@showUI ItemOverlayUI
+@itemSprite path:"Naninovel/MiniSprite/teddyBear_whiteBack" w:300 h:300
+"SpriteUIの表示テスト"
+@stop
